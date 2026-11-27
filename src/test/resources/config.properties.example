@@ -1,0 +1,4 @@
+#Укажите проверяемый номер телефона для тестирования регистрации
+web.base.url=https://mail.ru
+api.base.url=http://something.geoscan.aero/api
+phone.number=""
